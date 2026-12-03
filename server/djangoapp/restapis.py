@@ -42,25 +42,41 @@ def post_request(endpoint, json_payload, **kwargs):
 # def analyze_review_sentiments(text):
 # request_url = sentiment_analyzer_url+"analyze/"+text
 
+
 def analyze_review_sentiments(text):
-    request_url = sentiment_analyzer_url+"analyze/"+text
+    request_url = sentiment_analyzer_url + "analyze/" + requests.utils.quote(text, safe="")
+
     try:
-        # Call get method of requests library with URL and parameters
-        response = requests.get(request_url)
+        response = requests.get(request_url, timeout=10)
+        response.raise_for_status()
         return response.json()
+
     except Exception as err:
-        print(f"Unexpected {err=}, {type(err)=}")
-        print("Network exception occurred")
+        print("Sentiment analyzer unavailable:", err)
+
+        # Return a default sentiment instead of crashing Django
+        return {"sentiment": "neutral"}
+
 
 
 # def post_review(data_dict):
-def post_review(data_dict):
-    request_url = backend_url+"/insert_review"
-    try:
-        response = requests.post(request_url,json=data_dict)
-        print(response.json())
-        return response.json()
-    except Exception as err:
-        print(f"Network exception occurred: {err}")
-        return None
 
+def post_review(data_dict):
+    request_url = backend_url + "/insert_review"
+
+    try:
+        response = requests.post(
+            request_url,
+            json=data_dict,
+            timeout=10
+        )
+
+        print("Node API status:", response.status_code)
+        print("Node API response:", response.text)
+
+        response.raise_for_status()
+        return response.json()
+
+    except requests.exceptions.RequestException as err:
+        print("Review submission failed:", err)
+        return None
