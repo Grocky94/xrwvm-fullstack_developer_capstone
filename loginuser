@@ -1,0 +1,7 @@
+curl -X POST \
+-H "Content-Type: application/json" \
+-d '{"userName":"alvin","password":"123456"}' \
+"https://u25191020309-8000.theiadockernext-1-labs-prod-theiak8s-4-tor01.proxy.cognitiveclass.ai/djangoapp/login"
+
+Output:
+{"userName":"alvin","status":"Authenticated"}

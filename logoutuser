@@ -1,0 +1,8 @@
+
+cURL command:
+curl -i -b cookies.txt -X GET \
+"https://u25191020309-8000.theiadockernext-1-labs-prod-theiak8s-4-tor01.proxy.cognitiveclass.ai/djangoapp/logout"
+
+Output:
+HTTP/2 200
+{"userName": ""}
