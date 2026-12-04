@@ -1,0 +1,15 @@
+cURL command:
+curl -X GET "https://u25191020309-8000.theiadockernext-1-labs-prod-theiak8s-4-tor01.proxy.cognitiveclass.ai/djangoapp/reviews/dealer/1"
+
+Output:
+HTTP/2 200 
+date: Fri, 04 Dec 2026 09:21:24 GMT
+content-type: application/json
+content-length: 279
+x-powered-by: Express
+referrer-policy: same-origin
+cross-origin-opener-policy: same-origin
+set-cookie: jhub-reverse-tool-proxy=s%3Ab96e647d-3cd5-4a02-a7f4-e545a339a8bf.z%2BjuO8eLn7hoRjBhztrw3bBQlmhC04GD8BCoGJoEnnk; Domain=.cognitiveclass.ai; Path=/; Expires=Sat, 05 Dec 2026 06:36:47 GMT; HttpOnly; Secure; SameSite=Lax
+strict-transport-security: max-age=31536000; includeSubDomains
+
+{"status": 200, "reviews": [{"_id": "6b12860225c7499246360749", "id": 51, "name": "alvin", "dealership": 1, "review": "nice !! Great ha", "purchase": true, "purchase_date": "2016-01-14", "car_make": "Audi", "car_model": "A6", "car_year": 2010, "__v": 0, "sentiment": "neutral"
