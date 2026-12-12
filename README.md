@@ -4,23 +4,12 @@
 
 A full-stack web application that lets users browse car dealerships across the US, filter by state, read customer reviews with automated sentiment analysis, and submit new reviews.
 
----
-
-## Screenshots
-
-### Dealership Homepage
-![Dealership Homepage](screenshots/homepage.png)
-
-### Dealer Reviews with Sentiment Analysis
-![Dealer Reviews](screenshots/dealer-reviews.png)
-
-### Post a New Review
-![Post Review Form](screenshots/post-review.png)
-
-### CI/CD Pipeline (GitHub Actions)
-![GitHub Actions Passing Run](screenshots/github-actions.png)
-
----
+<img width="1910" height="447" alt="admin_user_logout" src="https://github.com/user-attachments/assets/cce7d0a0-73d8-4d1a-a1c6-0550bec0e088" />
+<img width="1916" height="545" alt="admin_user_django" src="https://github.com/user-attachments/assets/cab50c6a-7b9f-41b2-9eaf-5120ece769b5" />
+<img width="1906" height="968" alt="deployed_add_review" src="https://github.com/user-attachments/assets/4928b925-b6d4-47e3-903d-7528eaeeab4e" />
+<img width="1907" height="953" alt="deployed_dealer_detail" src="https://github.com/user-attachments/assets/196e38bb-1803-42dc-9dfe-a150b2526e30" />
+<img width="1912" height="960" alt="deployed_loggedin" src="https://github.com/user-attachments/assets/356feaf0-41ec-47d9-a292-1d39d83c8aad" />
+<img width="1905" height="962" alt="deployed_landingpage" src="https://github.com/user-attachments/assets/111e3bae-5b14-4d7f-a8b9-17dfeb104350" />
 
 ## Tech Stack & Architecture
 
