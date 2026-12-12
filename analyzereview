@@ -1,4 +1,5 @@
 cURL command:
-curl -X GET "https://sentianalyzer.2f4kzmw7v2t6.us-south.codeengine.appdomain.cloud/analyze/Fantastic/analyze/Fantastic%20services"
+curl -X GET "http://localhost:5050/analyze/Fantastic%20services"
 
 Output:
+{"sentiment": "positive"}
