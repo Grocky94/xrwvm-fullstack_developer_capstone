@@ -1,0 +1,4 @@
+cURL command:
+curl -X GET "https://sentianalyzer.2f4kzmw7v2t6.us-south.codeengine.appdomain.cloud/analyze/Fantastic/analyze/Fantastic%20services"
+
+Output:
